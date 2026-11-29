@@ -1,0 +1,20 @@
+id: gh-cabreradtm-repdix-telegram-database-bot
+name: repdix-telegram-database-bot
+source_url: https://github.com/CabreraDTM/repdix-telegram-database-bot
+category: complementary
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- aiogram bot
+- anilist
+- anilist api
+- anilist client
+- anilist python
+- anilist tracker
+- anime
+- data broker
+versus_refs: []
