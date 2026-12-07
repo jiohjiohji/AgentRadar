@@ -1,0 +1,20 @@
+id: gh-nexu-io-openmotion
+name: openmotion
+source_url: https://open-design.ai/motion/
+category: mcp-server
+pricing: free
+license: Apache-2.0
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- agent skills
+- ai
+- ai agents
+- animation
+- claude code
+- codex
+- deepseek harness
+- dsh
+versus_refs: []
