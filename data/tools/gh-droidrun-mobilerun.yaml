@@ -1,0 +1,20 @@
+id: gh-droidrun-mobilerun
+name: mobilerun
+source_url: https://mobilerun.ai/framework
+category: mcp-server
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- ai agent
+- ai agents
+- android
+- android automation
+- benchmarking
+- benchmarking framework
+- gui agent
+- ios
+versus_refs: []
