@@ -1,0 +1,20 @@
+id: gh-gary23w-f-ck-data-brokers
+name: f-ck_data_brokers
+source_url: https://agent.garrettstimpson.ca/remove
+category: mcp-server
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- ccpa
+- cli
+- data brokers
+- data deletion
+- gdpr
+- lgpd
+- mcp
+- mcp server
+versus_refs: []
