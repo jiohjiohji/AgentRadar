@@ -1,0 +1,20 @@
+id: gh-amirfish1-claude-command-center
+name: claude-command-center
+source_url: https://getccc.dev
+category: complementary
+pricing: free
+license: NOASSERTION
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- agent orchestration
+- agents
+- ai agents
+- ai coding agents
+- awesome claude code
+- bug triage
+- claude
+- claude code
+versus_refs: []
