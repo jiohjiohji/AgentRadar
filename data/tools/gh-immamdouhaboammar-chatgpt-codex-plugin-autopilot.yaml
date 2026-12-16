@@ -1,0 +1,20 @@
+id: gh-immamdouhaboammar-chatgpt-codex-plugin-autopilot
+name: chatgpt-codex-plugin-autopilot
+source_url: https://github.com/imMamdouhaboammar/chatgpt-codex-plugin-autopilot
+category: complementary
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- agent skill
+- agentic workflow
+- automation
+- bun
+- chatgpt
+- claude code
+- codex
+- cursor
+versus_refs: []
