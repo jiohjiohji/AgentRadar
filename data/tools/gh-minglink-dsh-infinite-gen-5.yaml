@@ -1,0 +1,20 @@
+id: gh-minglink-dsh-infinite-gen-5
+name: dsh-infinite-gen-5
+source_url: https://deepseek.stream/plugins/dsh-infinite-gen-5
+category: mcp-server
+pricing: free
+license: NOASSERTION
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- ai agent
+- antigravity
+- binary analysis
+- claude code
+- codex
+- decompiler
+- deepseek
+- deepseek harness
+versus_refs: []
