@@ -1,0 +1,20 @@
+id: gh-brenoepics-video-to-skill
+name: video-to-skill
+source_url: https://v2s.dev
+category: complementary
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- agent skills
+- ai agents
+- ai skill
+- ai skills
+- claude code
+- llm tools
+- rust
+- screencast
+versus_refs: []
