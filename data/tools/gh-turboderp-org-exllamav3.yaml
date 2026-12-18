@@ -1,0 +1,20 @@
+id: gh-turboderp-org-exllamav3
+name: exllamav3
+source_url: https://github.com/turboderp-org/exllamav3
+category: complementary
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- ai
+- ai tools
+- llm
+- llm inference
+- llm tools
+- local llm
+- mixture of experts
+- moe
+versus_refs: []
