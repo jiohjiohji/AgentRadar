@@ -1,0 +1,20 @@
+id: gh-siddhant-k-code-agent-trace
+name: agent-trace
+source_url: https://siddhant-k-code.github.io/agent-trace/
+category: mcp-server
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- agent observability
+- agent skills
+- agent trace
+- agents
+- ai agents
+- ai code review
+- claude code
+- cli
+versus_refs: []
