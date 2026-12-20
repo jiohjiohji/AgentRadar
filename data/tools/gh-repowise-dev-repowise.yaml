@@ -1,0 +1,20 @@
+id: gh-repowise-dev-repowise
+name: repowise
+source_url: https://repowise.dev
+category: mcp-server
+pricing: free
+license: AGPL-3.0
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- agentic coding
+- claude code
+- code complexity
+- code health
+- code intelligence
+- code quality
+- code review
+- coding agents
+versus_refs: []
