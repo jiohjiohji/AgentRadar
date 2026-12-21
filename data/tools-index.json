@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated": "2026-12-15",
+  "generated": "2026-12-21",
   "count": 50,
   "base_url": "https://raw.githubusercontent.com/jiohjiohji/AgentRadar/main/data/tools/",
   "tools": [
@@ -47,7 +47,7 @@
       "id": "gh-anthropics-prompt-tutorial",
       "name": "Anthropic Prompt Engineering Tutorial",
       "category": "prompt-library",
-      "status": "stale",
+      "status": "active",
       "tags": [
         "prompt-engineering",
         "tutorial",
