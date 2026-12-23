@@ -1,0 +1,20 @@
+id: gh-el4cteo-fast-anything
+name: fast-anything
+source_url: https://fastanything.com
+category: mcp-server
+pricing: free
+license: Apache-2.0
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- agent skills
+- ai agents
+- benchmark
+- claude code
+- claude code plugin
+- cli
+- codex
+- developer tools
+versus_refs: []
