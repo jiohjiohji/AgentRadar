@@ -1,0 +1,20 @@
+id: gh-atuinsh-atuin
+name: atuin
+source_url: https://atuin.sh
+category: mcp-server
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- ai agents
+- bash
+- claude code
+- codex
+- fish
+- history
+- mcp
+- rust
+versus_refs: []
