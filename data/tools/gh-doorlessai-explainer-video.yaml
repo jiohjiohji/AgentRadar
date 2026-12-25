@@ -1,0 +1,20 @@
+id: gh-doorlessai-explainer-video
+name: explainer-video
+source_url: https://doorlessai.github.io/explainer-video/
+category: mcp-server
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- agent skills
+- claude code
+- claude skills
+- code animation
+- codex
+- codex skill
+- cursor
+- data visualization
+versus_refs: []
