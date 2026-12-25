@@ -1,0 +1,20 @@
+id: gh-spree-spree
+name: spree
+source_url: https://spreecommerce.org
+category: mcp-server
+pricing: free
+license: BSD-3-Clause
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- ai agents
+- b2b commerce
+- docker
+- e commerce
+- ecommerce
+- ecommerce api
+- ecommerce framework
+- ecommerce platform
+versus_refs: []
