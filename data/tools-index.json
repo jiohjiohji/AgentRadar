@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated": "2026-12-21",
+  "generated": "2026-12-28",
   "count": 50,
   "base_url": "https://raw.githubusercontent.com/jiohjiohji/AgentRadar/main/data/tools/",
   "tools": [
@@ -548,7 +548,7 @@
       "id": "gh-josix-awesome-claude-md",
       "name": "Awesome Claude.md",
       "category": "claudemd-framework",
-      "status": "active",
+      "status": "stale",
       "tags": [
         "CLAUDE.md",
         "templates",
@@ -962,7 +962,7 @@
       "id": "gh-undeadlist-claude-code-agents",
       "name": "Claude Code Agents (undeadlist)",
       "category": "claude-plugin",
-      "status": "stale",
+      "status": "archived",
       "tags": [
         "subagents",
         "prompt-templates",
