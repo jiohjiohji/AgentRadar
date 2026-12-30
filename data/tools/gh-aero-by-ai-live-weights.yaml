@@ -1,0 +1,20 @@
+id: gh-aero-by-ai-live-weights
+name: live-weights
+source_url: https://aero-by-ai.github.io/live-weights/demo/
+category: mcp-server
+pricing: free
+license: AGPL-3.0
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- abliteration
+- activation steering
+- ai agents
+- ai debugger
+- gguf
+- interpretability
+- llama cpp
+- llm
+versus_refs: []
