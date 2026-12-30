@@ -1,0 +1,20 @@
+id: gh-nimbleway-webrouter
+name: webrouter
+source_url: https://docs.webrouter.net
+category: mcp-server
+pricing: free
+license: Apache-2.0
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- ai agents
+- browser automation
+- gateway
+- llm tools
+- mcp
+- mcp server
+- python
+- router
+versus_refs: []
