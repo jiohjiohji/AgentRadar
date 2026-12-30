@@ -1,0 +1,20 @@
+id: gh-bndrwe-bob
+name: bob
+source_url: https://github.com/bndrwe/bob/releases/latest
+category: mcp-server
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- 3d
+- agents
+- ai agents
+- cad
+- llm tools
+- mcp
+- path tracing
+- rattle
+versus_refs: []
