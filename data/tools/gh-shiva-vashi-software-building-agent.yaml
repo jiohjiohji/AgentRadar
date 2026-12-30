@@ -1,0 +1,20 @@
+id: gh-shiva-vashi-software-building-agent
+name: Software-Building-Agent
+source_url: https://github.com/shiva-vashi/Software-Building-Agent
+category: orchestration
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- agentic workflow
+- ai agents
+- claude agent
+- claude code
+- code generation
+- copilot agent
+- github copilot
+- llm
+versus_refs: []
