@@ -1,0 +1,20 @@
+id: gh-marker-inc-korea-autorag
+name: AutoRAG
+source_url: https://dazziapp.com
+category: mcp-server
+pricing: free
+license: Apache-2.0
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- agentic rag
+- ai agents
+- claude code
+- document parser
+- embeddings
+- file search
+- finder alternative
+- fine tuning
+versus_refs: []
