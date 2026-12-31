@@ -1,0 +1,20 @@
+id: gh-alpkeskin-mosint
+name: mosint
+source_url: https://github.com/alpkeskin/mosint
+category: mcp-server
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- ai agents
+- cybersecurity
+- data breach
+- email
+- email osint
+- evidence graph
+- go
+- information gathering
+versus_refs: []
