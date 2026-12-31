@@ -1,0 +1,15 @@
+id: gh-vavilonai-komanda-kursa
+name: komanda-kursa
+source_url: https://vavilonai.aspthea.com
+category: complementary
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- claude agent
+- claude code
+- online course
+versus_refs: []
