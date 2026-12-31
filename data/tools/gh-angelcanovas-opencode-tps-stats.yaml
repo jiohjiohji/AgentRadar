@@ -1,0 +1,20 @@
+id: gh-angelcanovas-opencode-tps-stats
+name: opencode-tps-stats
+source_url: https://github.com/AngelCanovas/opencode-tps-stats
+category: complementary
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- ai agents
+- claude agent
+- codex
+- developer tools
+- i18n
+- javascript
+- llm observability
+- opencode
+versus_refs: []
