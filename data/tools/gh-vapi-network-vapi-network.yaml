@@ -1,0 +1,20 @@
+id: gh-vapi-network-vapi-network
+name: vapi-network
+source_url: https://vapinetwork.ai
+category: mcp-server
+pricing: free
+license: Apache-2.0
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- agent economy
+- agent marketplace
+- agent payments
+- agentic commerce
+- ai agents
+- autonomous agents
+- base
+- bounty
+versus_refs: []
