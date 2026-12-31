@@ -1,0 +1,20 @@
+id: gh-feder-cr-jobs-applier-ai-agent
+name: Jobs_Applier_AI_Agent
+source_url: https://aihawk.app
+category: mcp-server
+pricing: free
+license: MIT
+status: active
+scores: null
+score_confidence: null
+score_history: []
+tags:
+- agentic ai
+- ai agent
+- ai agents
+- aihawk
+- auto apply
+- automation
+- chatgpt
+- claude
+versus_refs: []
